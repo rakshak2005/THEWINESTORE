@@ -69,12 +69,12 @@ export default function RootLayout({
     "image": "https://homemadewines.coorg/og-image.jpg",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Madikeri, Coorg",
+      "addressLocality": "JP Nagar, Bangalore",
       "addressRegion": "Karnataka",
       "addressCountry": "IN"
     },
     "priceRange": "$$",
-    "telephone": "+919980838180",
+    "telephone": "+919606182229",
     "url": "https://homemadewines.coorg"
   };
 

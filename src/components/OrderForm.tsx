@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 import { productsData } from "./ProductShowcase";
 
 // Replace with target WhatsApp contact phone number (including country code, without +, spaces, or dashes)
-const WHATSAPP_PHONE_NUMBER = "919980838180";
+const WHATSAPP_PHONE_NUMBER = "919606182229";
 
 export interface OrderFormValues {
   name: string;

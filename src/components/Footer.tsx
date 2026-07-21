@@ -56,9 +56,9 @@ export default function Footer() {
               <li className="flex items-start space-x-2">
                 <MapPin size={14} className="text-brand-gold shrink-0 mt-0.5" />
                 <span>
-                  Madikeri Highlands,<br />
-                  Coorg District, Karnataka,<br />
-                  India - 571201
+                  JP Nagar,<br />
+                  Bangalore, Karnataka,<br />
+                  India
                 </span>
               </li>
             </ul>
@@ -70,7 +70,7 @@ export default function Footer() {
             <ul className="space-y-3 text-xs text-brand-cream/70 font-light">
               <li className="flex items-center space-x-2">
                 <Phone size={14} className="text-brand-gold shrink-0" />
-                <span>+91 9980838180</span>
+                <span>+91 9606182229</span>
               </li>
               <li className="flex items-center space-x-2">
                 <Mail size={14} className="text-brand-gold shrink-0" />
